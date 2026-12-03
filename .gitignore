@@ -1,0 +1,25 @@
+# Secrets & local config
+.env
+*.env
+!hybrid_a.env.example
+
+# Runtime state, models & logs
+hybrid_a_state.json
+hybrid_a_state.json.tmp
+*.pkl
+*.log
+logs/
+*.jsonl
+
+# Python & virtualenvs
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Historical market data caches
+hist3y/
+hist10y/
+*.csv
+*.parquet
